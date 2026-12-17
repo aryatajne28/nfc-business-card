@@ -7,8 +7,8 @@ Schematic:\
 PCB:\
 <img width="357" height="220" alt="Screenshot 2026-12-17 132040" src="https://github.com/user-attachments/assets/a8c4bc44-e482-4e59-8920-575c8b003c8c" />
 
-<img width="394" height="262" alt="Screenshot 2026-12-17 132033" src="https://github.com/user-attachments/assets/85e1d00d-476e-46ac-acf3-4695689bd805" />
-\
+<img width="394" height="262" alt="Screenshot 2026-12-17 132033" src="https://github.com/user-attachments/assets/85e1d00d-476e-46ac-acf3-4695689bd805" /> 
+
 3D View:\
 <img width="452" height="284" alt="Screenshot 2026-12-17 132103" src="https://github.com/user-attachments/assets/91e3dcc9-9042-4259-b78b-7155cf6e0f72" />
 
